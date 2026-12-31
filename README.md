@@ -1,4 +1,10 @@
-# Academic Pages
+# Arata Ito (伊藤新)
+
+[Academic website](https://arataito17.github.io/webpage/) · [Publications](https://arataito17.github.io/webpage/publication/)
+
+I study human-computer interaction and accessibility at Waseda University (早稲田大学).
+
+## Academic Pages
 **Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
 ![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")

@@ -1,13 +1,14 @@
 ---
 permalink: /
-title: "Arata Ito"
+title: "Arata Ito (伊藤新)"
+description: "Arata Ito (伊藤新) is a graduate student at Waseda University (早稲田大学) studying human-computer interaction and accessibility for blind people."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-Graduate Student at Waseda University
+Graduate Student at Waseda University (<span lang="ja">早稲田大学</span>)
 
 **Interest**: Human Computer Interaction (HCI), Accessibility
 
